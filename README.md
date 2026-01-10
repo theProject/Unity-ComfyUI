@@ -1,4 +1,4 @@
-# ComfyUI-Unity
+# Unity-ComfyUI
 
 ComfyUI-Unity is an interface between **ComfyUI** and **Unity**, providing a seamless way to manage and interact with ComfyUI models directly within the Unity environment. It allows users to explore all models included in ComfyUI, select various processing options, and review generated results in real-time through an integrated Unity UI.
 
